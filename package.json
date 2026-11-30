@@ -1,0 +1,21 @@
+{
+  "name": "puppeteer-booking-tests",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:bdd": "cucumber-js features/booking.feature --require features/support/hooks.js --require features/step_definitions/bookingSteps.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "jest": "^30.5.2",
+    "jest-puppeteer": "^11.0.0",
+    "puppeteer": "^24.43.1"
+  }
+}
